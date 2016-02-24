@@ -3,15 +3,15 @@
 
 [News herald](http://newsherald.ifconit.com/) is a publication of daily or weekly and includes international news, stories, advertisements, announcements, sports news and business news. It is important method to let people know everything that happen in their local area around the world. Even with the advancements in computer and mobile technology.  
 
-It is important to know the different section in news application for android and iOS. What information each content contains, in this busy schedule life we hardly get time to pick up the newspaper and read it. But with the news application for android and iOS we can easily go through any news and headlines in no time and get news headline easily.
+It is important to know the different section in[news herald ](http://newsherald.ifconit.com/)S. What information each content contains, in this busy schedule life we hardly get time to pick up the newspaper and read it. But with the news application for android and iOS we can easily go through any news and headlines in no time and get news headline easily.
   
-News Herald is specially designed for android and iOS to keep us updated from the current information going in and around the world. This news application for android and iOS has different categories such as:
+News Herald is specially designed for android and iOS to keep us updated from the current information going in and around the world. This [news application for android ans iOS](http://newsherald.ifconit.com/) has different categories such as:
 
 Headlines: This tells us about the today’s headlines or the important news which is important for the day.
 
 Latest News: This section will show us all the new news which is being fetched and shows us thought world.
 
-India: people out their can use this application to know the latest news about India of the Indians who all are living outside can use this application News Herald for knowing news about their country.
+India: people out their can use this application to know the latest news about India of the Indians who all are living outside can use this applicationfor knowing news about their country.
 
 International News:  It broadcast the news all over the world, what is going in other countries also.
 
